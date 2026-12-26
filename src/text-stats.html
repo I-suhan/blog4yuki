@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>文本统计 · YUKINEI 寒酥</title>
+  <meta name="description" content="统计文本的非空白字符、词组、行数和 UTF-8 字节数。">
+  <link rel="icon" href="./assets/seal.svg" type="image/svg+xml">
+  <script src="./js/theme.js"></script>
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/themes.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages/tools.css">
+  <script src="./js/tool-config.js" defer></script>
+  <script src="./js/text-stats.js" defer></script>
+</head>
+
+<body>
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="YUKINEI 首页">YUKINEI</a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="./notes.html">笔记</a>
+        <a href="./tools.html" aria-current="location">工具</a>
+        <a href="./about.html">关于</a>
+        <button class="theme-toggle" type="button" aria-label="切换到深色" hidden></button>
+      </nav>
+    </header>
+
+    <main class="content">
+      <a class="back-link" href="./tools.html">← 返回工具</a>
+      <h1>文本统计</h1>
+      <form id="text-stats-form">
+        <label for="text-stats-input">文本内容</label>
+        <textarea id="text-stats-input" rows="6" maxlength="900000" placeholder="在这里粘贴文本…"
+          aria-describedby="stats-hint" required></textarea>
+        <p class="hint" id="stats-hint">字符数不计空白。词组按空格、换行等空白字符分隔。</p>
+        <button class="primary-button" type="submit">开始统计</button>
+      </form>
+      <p id="text-stats-status" class="status" role="status"></p>
+      <dl id="text-stats-results" class="stats" hidden>
+        <div><dt>字符</dt><dd id="text-stats-characters">0</dd></div>
+        <div><dt>词组</dt><dd id="text-stats-words">0</dd></div>
+        <div><dt>行数</dt><dd id="text-stats-lines">0</dd></div>
+        <div><dt>UTF-8 字节</dt><dd id="text-stats-bytes">0</dd></div>
+      </dl>
+      <noscript>请启用 JavaScript 使用文本统计。</noscript>
+    </main>
+
+    <footer class="site-footer">© 2026 &nbsp; YUKINEI · 寒酥</footer>
+  </div>
+
+  <nav class="floating-actions" aria-label="快捷操作">
+    <a class="floating-action floating-home" href="./index.html" aria-label="返回主页" title="返回主页"></a>
+  </nav>
+</body>
+
+</html>

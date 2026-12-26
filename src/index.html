@@ -2,64 +2,52 @@
 <html lang="zh-CN">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>寒酥</title>
-
-    <link rel="stylesheet" href="./css/themes.css">
-    <link rel="stylesheet" href="./css/base.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>随手记一点 · YUKINEI 寒酥</title>
+  <meta name="description" content="寒酥的读书与日常。最近在做什么，去过哪里，又突然想起了什么。">
+  <link rel="icon" href="./assets/seal.svg" type="image/svg+xml">
+  <script src="./js/theme.js"></script>
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/themes.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages/home.css">
 </head>
 
-<body class="theme-peach">
-    <div class="snow" aria-hidden="true">
-        <span>❄</span>
-        <span>·</span>
-        <span>❄</span>
-        <span>·</span>
-        <span>❄</span>
-        <span>·</span>
-    </div>
+<body class="home">
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="YUKINEI 首页">YUKINEI</a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="./notes.html">笔记</a>
+        <a href="./tools.html">工具</a>
+        <a href="./about.html">关于</a>
+        <button class="theme-toggle" type="button" aria-label="切换到深色" hidden></button>
+      </nav>
+    </header>
 
-    <main class="page">
-        <header class="site-header">
-            <a class="brand" href="./index.html" aria-label="YUKINEI 首页">
-                <span class="brand-main">YUKI</span><span class="brand-accent">NEI</span>
-            </a>
-
-            <nav class="site-nav" aria-label="主导航">
-                <a href="./notes.html">Notes</a>
-                <a href="./about.html">About</a>
-            </nav>
-        </header>
-
-        <section class="hero">
-            <div class="seal" aria-hidden="true">酥</div>
-
-            <h1 class="hero-title">YUKINEI</h1>
-
-            <p class="hero-subtitle">随手记一点</p>
-
-            <p class="hero-desc">最近在做什么，去过哪里，又突然想起了什么。</p>
-
-            <p class="hero-note"> 有些事情写下来就够了，<br>
-                不一定要有答案，也不一定要有人看到。
-            </p>
-
-            <a class="hero-button" href="./notes.html">浏览笔记</a>
-        </section>
-
-        <div class="section-divider"></div>
-
-        <footer class="site-footer">
-            <div class="footer-mark">YUKINEI · 寒酥</div>
-            <a class="footer-email" href="mailto:yuukinei@qq.com">yuukinei@qq.com</a>
-            <div>© 2026 yukinei.com</div>
-        </footer>
+    <main class="hero">
+      <div class="intro">
+        <p class="byline">寒 酥 <span aria-hidden="true"></span> 读书与日常</p>
+        <h1>随手记一点<span class="seal" aria-hidden="true">酥</span></h1>
+        <p class="hero-description">最近在做什么，去过哪里，<br>又突然想起了什么。</p>
+        <a class="open-notes" href="./notes.html">
+          <span class="mark">翻开笔记</span>
+          <svg width="33" height="12" viewBox="0 0 33 12" fill="none" aria-hidden="true">
+            <path d="M1 7.5Q19 6.9 31 7.5Q27 6.2 24 2.2" stroke="currentColor"
+              stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
     </main>
 
-    <script src="./js/theme.js" defer></script>
-    <nav class="floating-actions" aria-label="快捷操作"><a class="floating-action" href="./index.html" aria-label="返回主页"
-            title="返回主页"><span aria-hidden="true">⌂</span><span class="floating-action-label">主页</span></a></nav>
+    <footer class="site-footer">© 2026 &nbsp; YUKINEI · 寒酥</footer>
+  </div>
+
+  <nav class="floating-actions" aria-label="快捷操作">
+    <a class="floating-action floating-home" href="./index.html" aria-label="返回主页" title="返回主页"></a>
+  </nav>
 </body>
 
 </html>

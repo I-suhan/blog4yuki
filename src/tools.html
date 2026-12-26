@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>工具 · YUKINEI 寒酥</title>
+  <meta name="description" content="视频与直播、文本统计和其他日常小工具。">
+  <link rel="icon" href="./assets/seal.svg" type="image/svg+xml">
+  <script src="./js/theme.js"></script>
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/themes.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages/tools.css">
+  <script src="./js/tool-config.js" defer></script>
+  <script src="./js/tool-catalog.js" defer></script>
+</head>
+
+<body>
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="YUKINEI 首页">YUKINEI</a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="./notes.html">笔记</a>
+        <a href="./tools.html" aria-current="page">工具</a>
+        <a href="./about.html">关于</a>
+        <button class="theme-toggle" type="button" aria-label="切换到深色" hidden></button>
+      </nav>
+    </header>
+
+    <main class="content">
+      <h1>工具</h1>
+      <div id="tools-grid">
+        <a class="list-link tool-link" data-tool-id="video" href="./video.html">
+          <span>视频与直播<small>在线播放，或生成分享链接</small></span>
+        </a>
+        <a class="list-link tool-link" data-tool-id="text-stats" href="./text-stats.html">
+          <span>文本统计<small>查看字符数、词组数、行数和字节数</small></span>
+        </a>
+      </div>
+    </main>
+
+    <footer class="site-footer">© 2026 &nbsp; YUKINEI · 寒酥</footer>
+  </div>
+
+  <nav class="floating-actions" aria-label="快捷操作">
+    <a class="floating-action floating-home" href="./index.html" aria-label="返回主页" title="返回主页"></a>
+  </nav>
+</body>
+
+</html>

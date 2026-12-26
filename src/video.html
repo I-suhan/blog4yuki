@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>视频与直播 · YUKINEI 寒酥</title>
+  <meta name="description" content="在线播放视频，或为视频和直播生成分享链接。">
+  <link rel="icon" href="./assets/seal.svg" type="image/svg+xml">
+  <script src="./js/theme.js"></script>
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/themes.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages/tools.css">
+  <script src="./js/tool-config.js" defer></script>
+  <script src="./js/video-parser.js" defer></script>
+  <script src="./js/backend-video.js" defer></script>
+</head>
+
+<body>
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="YUKINEI 首页">YUKINEI</a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="./notes.html">笔记</a>
+        <a href="./tools.html" aria-current="location">工具</a>
+        <a href="./about.html">关于</a>
+        <button class="theme-toggle" type="button" aria-label="切换到深色" hidden></button>
+      </nav>
+    </header>
+
+    <main class="content">
+      <a class="back-link" href="./tools.html">← 返回工具</a>
+      <h1>视频与直播</h1>
+      <div class="video-modes" role="group" aria-label="选择用途">
+        <button type="button" aria-pressed="true" aria-controls="play-panel">在线播放</button>
+        <button type="button" aria-pressed="false" aria-controls="share-panel">生成分享链接</button>
+      </div>
+
+      <section id="play-panel" aria-label="在线播放">
+        <form id="video-form">
+          <label for="video-url">视频链接</label>
+          <div class="input-row">
+            <input id="video-url" name="url" type="url" inputmode="url" placeholder="https://…"
+              aria-describedby="play-hint" autocomplete="off" required>
+            <button class="primary-button" type="submit">播放</button>
+          </div>
+          <p class="hint" id="play-hint">支持哔哩哔哩、YouTube 播放页，以及 MP4、WebM 和 OGG 视频直链。</p>
+        </form>
+        <p class="status" id="video-status" role="status"></p>
+        <div id="video-result" hidden>
+          <div class="video-frame" id="video-frame"></div>
+          <div class="video-links">
+            <a id="video-source" target="_blank" rel="noopener noreferrer">打开原链接 ↗</a>
+            <a id="video-parsed-link" target="_blank" rel="noopener noreferrer">打开播放器链接 ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="share-panel" aria-label="生成分享链接" hidden>
+        <form id="backend-video-form">
+          <label for="backend-video-url">视频或直播页面链接</label>
+          <div class="input-row">
+            <input id="backend-video-url" name="url" type="url" inputmode="url" placeholder="https://…"
+              aria-describedby="share-hint" autocomplete="off" required>
+            <button class="primary-button" type="submit">生成链接</button>
+          </div>
+          <p class="hint" id="share-hint">生成链接需要解析服务。普通视频处理完成后可以分享，直播链接只在直播期间可用。</p>
+        </form>
+        <p class="status" id="backend-video-status" role="status"></p>
+        <div class="backend-video-results" id="backend-video-results" hidden></div>
+      </section>
+      <noscript>请启用 JavaScript 使用视频工具。</noscript>
+    </main>
+
+    <footer class="site-footer">© 2026 &nbsp; YUKINEI · 寒酥</footer>
+  </div>
+
+  <nav class="floating-actions" aria-label="快捷操作">
+    <a class="floating-action floating-home" href="./index.html" aria-label="返回主页" title="返回主页"></a>
+  </nav>
+</body>
+
+</html>

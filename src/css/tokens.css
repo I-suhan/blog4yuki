@@ -1,0 +1,37 @@
+:root {
+  --content-width: 1080px;
+  --reading-width: 720px;
+  --gutter: clamp(16px, 5vw, 56px);
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --serif: "Songti SC", "Noto Serif SC", SimSun, STSong, serif;
+  --ui: system-ui, "Microsoft YaHei", sans-serif;
+  --page-title: clamp(32px, 4.4vw, 36px);
+  --body-size: 17px;
+  --small: 14px;
+  --line-height: 1.9;
+
+  --target: 44px;
+  --field-radius: 12px;
+  --panel-radius: 16px;
+  --duration: 200ms;
+}
+
+@media (max-width: 580px) {
+  :root {
+    --body-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration: 0s;
+  }
+}

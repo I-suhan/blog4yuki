@@ -1,0 +1,216 @@
+/* 页眉、页脚与右下角快捷操作 */
+.site-header, .site-footer, .site-nav, .brand, .site-nav a {
+  display: flex;
+  align-items: center;
+}
+
+.site-header {
+  justify-content: space-between;
+  min-height: 72px;
+}
+
+.brand, .site-nav a, .theme-toggle, .floating-action {
+  min-height: var(--target);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.brand {
+  font: 17px/1 Georgia, "Times New Roman", serif;
+  letter-spacing: 0.18em;
+}
+
+.site-nav {
+  gap: clamp(4px, 2vw, 24px);
+  margin-right: -10px;
+  font-size: 15px;
+}
+
+.site-nav a {
+  justify-content: center;
+  min-width: var(--target);
+}
+
+.site-nav [aria-current], .site-header :is(a, button):is(:hover, :focus-visible),
+.floating-action:is(:hover, :focus-visible) {
+  color: var(--main);
+}
+
+.theme-toggle, .floating-action {
+  display: grid;
+  place-items: center;
+  width: var(--target);
+}
+
+.theme-toggle::before, .floating-home::before {
+  content: "";
+  width: 19px;
+  height: 19px;
+  background: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
+}
+
+.theme-toggle {
+  --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linejoin='round'%3E%3Cpath d='M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z'/%3E%3C/svg%3E");
+}
+
+.theme-night .theme-toggle {
+  --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2'/%3E%3C/svg%3E");
+}
+
+.site-footer {
+  min-height: var(--space-8);
+  padding-right: var(--space-7);
+  color: var(--weak);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+.floating-actions {
+  position: fixed;
+  z-index: 3;
+  right: max(4px, var(--gutter) - 12px, (100vw - var(--content-width)) / 2 - 12px, env(safe-area-inset-right));
+  bottom: max(10px, env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.floating-action {
+  color: var(--weak);
+  border-radius: 50%;
+  background: var(--bg);
+}
+
+.home .floating-action {
+  background: transparent;
+}
+
+.floating-home {
+  --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.5' stroke-linejoin='round'%3E%3Cpath d='M2 11 12 3l10 8M5 9v12h5v-7h4v7h5V9'/%3E%3C/svg%3E");
+}
+
+/* 入口、当前栏目与科目共用同一条桃粉底线。 */
+.mark, .site-nav [aria-current] {
+  position: relative;
+  isolation: isolate;
+}
+
+.mark::before, .site-nav [aria-current]::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: -0.28em;
+  right: -0.25em;
+  bottom: -0.04em;
+  height: 0.66em;
+  background: var(--peach);
+  transform: rotate(-1.5deg);
+  border-radius: 2px 0 1px 0;
+  pointer-events: none;
+}
+
+.site-nav [aria-current]::before {
+  inset-inline: 0.18em;
+  bottom: calc(50% - 0.67em);
+}
+
+.seal {
+  display: inline-grid;
+  place-items: center;
+  vertical-align: top;
+  width: 1.62em;
+  height: 1.68em;
+  margin: 0.62em 0 0 0.76em;
+  color: var(--seal);
+  background: var(--peach);
+  border: 1px solid color-mix(in srgb, var(--seal) 59%, var(--peach));
+  border-radius: 4% 2% 4% 3%;
+  transform: rotate(3deg);
+  font: 400 0.4em/1 STKaiti, KaiTi, var(--serif);
+  letter-spacing: 0;
+}
+
+.byline {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+  font-size: var(--small);
+  line-height: 1.5;
+  letter-spacing: 0.14em;
+  color: var(--main);
+}
+
+.byline span {
+  width: var(--space-6);
+  height: 1px;
+  background: currentColor;
+  opacity: 0.44;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  margin-bottom: var(--space-3);
+  font: var(--small)/1.65 var(--ui);
+  text-decoration: none;
+}
+
+.back-link:is(:hover, :focus-visible) {
+  text-decoration: underline;
+}
+
+/* 笔记与工具目录 */
+.list-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: 52px;
+  padding-block: var(--space-3);
+  border-bottom: 1px solid var(--line);
+  color: var(--text);
+  font-size: 17px;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.list-link::after {
+  content: "→";
+  content: "→" / "";
+  color: var(--main);
+}
+
+.list-link:is(:hover, :focus-visible) {
+  color: var(--main);
+  background: linear-gradient(90deg, var(--peach), transparent 84%);
+}
+
+@media (max-width: 580px) {
+  .site-header {
+    min-height: var(--space-8);
+  }
+
+  .brand {
+    font-size: 14px;
+    letter-spacing: 0.09em;
+  }
+
+  .site-nav {
+    gap: 0;
+  }
+}
+
+@media (forced-colors: active) {
+  .theme-toggle::before, .floating-home::before {
+    forced-color-adjust: none;
+    background: ButtonText;
+  }
+
+  .mark, .site-nav [aria-current] {
+    text-decoration: underline;
+  }
+}

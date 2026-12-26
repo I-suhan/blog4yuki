@@ -2,47 +2,73 @@
 <html lang="zh-CN">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>价格计算 · YUKINEI</title>
-    <meta name="description" content="价格计算｜YUKINEI 寒酥笔记">
-    <link rel="stylesheet" href="../css/themes.css">
-    <link rel="stylesheet" href="../css/base.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>价格计算 · YUKINEI 寒酥</title>
+  <meta name="description" content="价格计算｜YUKINEI 寒酥笔记">
+  <link rel="icon" href="../assets/seal.svg" type="image/svg+xml">
+  <script src="../js/theme.js"></script>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/themes.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages/notes.css">
 </head>
 
-<body class="theme-peach">
-    <main class="page article-page">
-        <header class="site-header"><a class="brand" href="../index.html" aria-label="YUKINEI 首页"><span
-                    class="brand-main">YUKI</span><span class="brand-accent">NEI</span></a>
-            <nav class="site-nav"><a href="../notes.html">Notes</a><a href="../about.html">About</a></nav>
-        </header>
-        <article class="article-content"><a class="article-back" href="../notes.html">← 返回首页</a>
-            <h1>价格计算</h1>
-            <div class="article-body">
-                <h4># 价格计算</h4>
-                <pre class="article-formula">商品价格总额=所需的执行流通手段职能的货币量=货币价值量 \times 单位时间内货币平均流通速度</pre>
-                <pre class="article-formula">商品价格总额=商品A价格+商品B价格+商品C价格+...</pre>
-                <p>​ 一定时间内商品流通过程：</p>
-                <pre class="article-formula">\frac {商品价格总额}{同名货币流通次数}=执行流通手段职能的货币量</pre>
-                <pre class="article-formula">\frac {同名货币流通次数}{流通时间}=单位时间内货币平均流通速度</pre>
-                <p>​ 可得：</p>
-                <pre class="article-formula">\frac {商品A价格+商品B价格+商品C价格+...}{单位时间内货币平均流通速度 \times 流通时间}
-=所需的执行流通手段职能的货币量</pre>
-                <p>​ 在商品价格不变时，由于流通商品量增加，或者货币流通速度减低，或者这两种情况同时发生，流通手段量就会增加。反之，由于商品量减少，或者货币流通速度增加，流通手段量就会减少。</p>
-                <p>​ 在商品价格普遍提高时，如果流通商品量的减少同商品价格的上涨保持相同的比例，或流通的商品量不变，而货币流通速度的增加同价格的上涨一样迅速，流通手段量就会不变。如果商品量的减少或货币流通速度的增加比价格的上涨更迅速，流通手段量就会减少。
-                </p>
-                <p>​ 在商品价格普遍下降时，如果商品量的增加同商品价格的跌落保
-                    持相同的比例，或货币流通速度的减低同价格的跌落保持相同的比例，流通手段量就会依然不变。如果商品量的增加或货币流通速度的减低比商品价格的跌落更迅速，流通手段量就会增加。</p>
-            </div><a class="article-back article-back-bottom" href="../notes.html">← 返回笔记列表</a>
-        </article>
-        <footer class="site-footer">
-            <div class="footer-mark">YUKINEI · 寒酥</div><a class="footer-email"
-                href="mailto:yuukinei@qq.com">yuukinei@qq.com</a>
-            <div>© 2026 yukinei.com</div>
-        </footer>
+<body>
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="../index.html" aria-label="YUKINEI 首页">YUKINEI</a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="../notes.html" aria-current="location">笔记</a>
+        <a href="../tools.html">工具</a>
+        <a href="../about.html">关于</a>
+        <button class="theme-toggle" type="button" aria-label="切换到深色" hidden></button>
+      </nav>
+    </header>
+
+    <main class="content prose">
+      <article>
+        <a class="back-link" href="../notes.html">← 返回笔记</a>
+        <h1>价格计算</h1>
+        <div class="article-body">
+          <div class="equation">
+            <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>商品价格总额</mtext></mrow><annotation encoding="application/x-tex">\text{商品价格总额}</annotation></semantics></math></span>
+            <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo>=</mo><mtext>所需的执行流通手段职能的货币量</mtext></mrow><annotation encoding="application/x-tex">=\text{所需的执行流通手段职能的货币量}</annotation></semantics></math></span>
+            <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo>=</mo><mtext>货币价值量</mtext><mo>×</mo><mtext>单位时间内货币平均流通速度</mtext></mrow><annotation encoding="application/x-tex">=\text{货币价值量}\times\text{单位时间内货币平均流通速度}</annotation></semantics></math></span>
+          </div>
+          <div class="equation">
+            <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>商品价格总额</mtext></mrow><annotation encoding="application/x-tex">\text{商品价格总额}</annotation></semantics></math></span>
+            <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo>=</mo><mtext>商品A价格</mtext><mo>+</mo><mtext>商品B价格</mtext><mo>+</mo><mtext>商品C价格</mtext><mo>+</mo><mo>…</mo></mrow><annotation encoding="application/x-tex">=\text{商品A价格}+\text{商品B价格}+\text{商品C价格}+\ldots</annotation></semantics></math></span>
+          </div>
+          <p>一定时间内商品流通过程：</p>
+          <div class="equation">
+            <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mtext>商品价格总额</mtext><mtext>同名货币流通次数</mtext></mfrac></mrow><annotation encoding="application/x-tex">\frac{\text{商品价格总额}}{\text{同名货币流通次数}}</annotation></semantics></math></span>
+            <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo>=</mo><mtext>执行流通手段职能的货币量</mtext></mrow><annotation encoding="application/x-tex">=\text{执行流通手段职能的货币量}</annotation></semantics></math></span>
+          </div>
+          <div class="equation">
+            <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mtext>同名货币流通次数</mtext><mtext>流通时间</mtext></mfrac></mrow><annotation encoding="application/x-tex">\frac{\text{同名货币流通次数}}{\text{流通时间}}</annotation></semantics></math></span>
+            <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo>=</mo><mtext>单位时间内货币平均流通速度</mtext></mrow><annotation encoding="application/x-tex">=\text{单位时间内货币平均流通速度}</annotation></semantics></math></span>
+          </div>
+          <p>可得：</p>
+          <div class="equation">
+            <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mrow><mtext>商品A价格</mtext><mo>+</mo><mtext>商品B价格</mtext><mo>+</mo><mtext>商品C价格</mtext><mo>+</mo><mo>…</mo></mrow><mrow><mtext>单位时间内货币平均流通速度</mtext><mo>×</mo><mtext>流通时间</mtext></mrow></mfrac></mrow><annotation encoding="application/x-tex">\frac{\text{商品A价格}+\text{商品B价格}+\text{商品C价格}+\ldots}{\text{单位时间内货币平均流通速度}\times\text{流通时间}}</annotation></semantics></math></span>
+            <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mo>=</mo><mtext>所需的执行流通手段职能的货币量</mtext></mrow><annotation encoding="application/x-tex">=\text{所需的执行流通手段职能的货币量}</annotation></semantics></math></span>
+          </div>
+          <p>在商品价格不变时，由于流通商品量增加，或者货币流通速度减低，或者这两种情况同时发生，流通手段量就会增加。反之，由于商品量减少，或者货币流通速度增加，流通手段量就会减少。</p>
+          <p>在商品价格普遍提高时，如果流通商品量的减少同商品价格的上涨保持相同的比例，或流通的商品量不变，而货币流通速度的增加同价格的上涨一样迅速，流通手段量就会不变。如果商品量的减少或货币流通速度的增加比价格的上涨更迅速，流通手段量就会减少。</p>
+          <p>在商品价格普遍下降时，如果商品量的增加同商品价格的跌落保持相同的比例，或货币流通速度的减低同价格的跌落保持相同的比例，流通手段量就会依然不变。如果商品量的增加或货币流通速度的减低比商品价格的跌落更迅速，流通手段量就会增加。</p>
+        </div>
+        <a class="back-link article-back-bottom" href="../notes.html">← 返回笔记列表</a>
+      </article>
     </main>
-    <nav class="floating-actions" aria-label="快捷操作"><a class="floating-action" href="../index.html" aria-label="返回主页"
-            title="返回主页"><span aria-hidden="true">⌂</span><span class="floating-action-label">主页</span></a></nav>
+
+    <footer class="site-footer">© 2026 &nbsp; YUKINEI · 寒酥</footer>
+  </div>
+
+  <nav class="floating-actions" aria-label="快捷操作">
+    <a class="floating-action floating-home" href="../index.html" aria-label="返回主页" title="返回主页"></a>
+  </nav>
 </body>
 
 </html>
